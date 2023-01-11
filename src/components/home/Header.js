@@ -2,8 +2,8 @@ import React from 'react';
 import { BsGithub } from "react-icons/bs";
 import { AiFillLinkedin } from "react-icons/ai";
 import { AiFillYoutube } from "react-icons/ai";
-import mahbubImg from "../../assets/images/removebg.png";
-import brushbg from "../../assets/images/brushbg.png";
+import mahbubImg from "../../assets/images/bg.png";
+import brushbg from "../../assets/images/bg.gif";
 
 const Header = () => {
     return (
@@ -36,7 +36,7 @@ const Header = () => {
                     </div>
                     {/* <!-- ... --> */}
                     <div className='md:col-span-1 col-span-2 md:order-none order-first grid content-center justify-center'>
-                        <div className="" style={{background: `url(${brushbg})`, backgroundRepeat: 'no-repeat', backgroundSize: 'cover', backgroundPosition: 'center'}}>
+                        <div className="border-8 border-purple-500" style={{background: `url(${brushbg})`, backgroundRepeat: 'no-repeat', backgroundSize: 'cover', backgroundPosition: 'center'}}>
                             <img className='object-contain' src={mahbubImg} alt="" />
                         </div>
                     </div>

@@ -2,8 +2,9 @@ import React from 'react';
 
 const Header = () => {
     return (
-        <div>
+        <div className='p-5 border m-5'>
             hdeader
+            <form action="" method="post"></form>
         </div>
     );
 };

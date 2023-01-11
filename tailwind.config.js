@@ -7,7 +7,8 @@ module.exports = {
     extend: {
       fontFamily: {
         'poppins': ['Poppins', 'sans-serif'],
-        'inter': ['Inter', 'sans-serif']
+        'inter': ['Inter', 'sans-serif'],
+        'rubik': ['Rubik Gemstones', 'cursive']
       },
       colors: {
         'primary': '#3056D3',

@@ -3,14 +3,16 @@ import { BsGithub } from "react-icons/bs";
 import { AiFillLinkedin } from "react-icons/ai";
 import { AiFillYoutube } from "react-icons/ai";
 import mahbubImg from "../../assets/images/bg.png";
-import brushbg from "../../assets/images/bg.gif";
+import brushbg from "../../assets/images/bg.webp";
+import LogoSlider from './LogoSlider';
+import Video from './Video';
 
 const Header = () => {
     return (
-        <div className="bg-[#F6F4F0]">
-            <div className='container mx-auto'>
+        <div className="bg-[#F6F4F0] md:py-20 py-10">
+            <div className='container mx-auto lg:px-0 px-2 md:text-left text-center'>
                 <div class="grid grid-cols-2 gap-4">
-                    <div className='py-20 md:col-span-1 col-span-2 grid content-center'>
+                    <div className='md:col-span-1 col-span-2 grid content-center'>
                         <h3 className='text-2xl font-semibold font-poppins py-2 text-[#F95025]'>Hello, I'm</h3>
                         <h1 className='text-4xl font-bold font-poppins py-1'>Munir Uddin Mahbub</h1>
                         <h5 className="text-lg font-poppins font-semibold py-2">
@@ -19,7 +21,7 @@ const Header = () => {
                         <p className="text-gray-700 font-poppins">
                             Web Design & Development is my passion, I get deeper to understand client's need & problems. My mission is to satisfy every client and become myself a pro developer to learn new updates every day. You'll get lifetime support in any situation, I Premise that, You'll get Fanatical Support and Absolutely Positively On-time Delivery.
                         </p>
-                        <div className="flex py-4 gap-4">
+                        <div className="flex md:justify-start justify-center py-4 gap-4">
                             <button className="py-1.5 px-4 font-poppins text-sm rounded-full text-white bg-[#F64E23]">About Me</button>
                             <div className='flex gap-1 items-center'>
                                 <a href="https://github.com/mahbub-hasan2" target="_blank" rel="noopener noreferrer" className='rounded-lg text-gray-500 hover:text-gray-800 hover:bg-gray-100 p-1' >
@@ -35,9 +37,24 @@ const Header = () => {
                         </div>
                     </div>
                     {/* <!-- ... --> */}
-                    <div className='md:col-span-1 col-span-2 md:order-none order-first grid content-center justify-center'>
-                        <div className="border-8 border-purple-500" style={{background: `url(${brushbg})`, backgroundRepeat: 'no-repeat', backgroundSize: 'cover', backgroundPosition: 'center'}}>
-                            <img className='object-contain' src={mahbubImg} alt="" />
+                    <div
+                        style={{
+                            background: `url(https://www.nicepng.com/png/full/6-66792_png-file-size-watercolour-brush-stroke-paint.png)`,
+                            backgroundRepeat: 'no-repeat',
+                            backgroundSize: 'cover',
+                            backgroundPosition: 'center'
+                        }}
+                        className=' relative md:col-span-1 col-span-2 md:order-none order-first grid content-center justify-center'
+                    >
+                        <div className="sm:h-auto h-48">
+                            <img className='md:h-auto h-full' src={mahbubImg} alt="" />
+
+                        </div>
+                        <div className="">
+                            {/* <Video/> */}
+                        </div>
+                        <div className="hidden md:block rounded-full px-10 py-2 absolute -bottom-7 right-0 bg-[#fffdff8c] w-full">
+                            <LogoSlider/>
                         </div>
                     </div>
                 </div>

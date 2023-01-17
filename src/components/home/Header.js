@@ -3,9 +3,8 @@ import { BsGithub } from "react-icons/bs";
 import { AiFillLinkedin } from "react-icons/ai";
 import { AiFillYoutube } from "react-icons/ai";
 import mahbubImg from "../../assets/images/bg.png";
-import brushbg from "../../assets/images/bg.webp";
+import bg_mahbub from "../../assets/images/bg_mahbub.jpg";
 import LogoSlider from './LogoSlider';
-import Video from './Video';
 
 const Header = () => {
     return (
@@ -39,7 +38,7 @@ const Header = () => {
                     {/* <!-- ... --> */}
                     <div
                         style={{
-                            background: `url(https://i.pinimg.com/564x/2f/ee/7b/2fee7b9db300f3d7932499273b70dfc7.jpg)`,
+                            background: `url(${bg_mahbub})`,
                             backgroundRepeat: 'no-repeat',
                             backgroundSize: 'cover',
                             backgroundPosition: 'center'

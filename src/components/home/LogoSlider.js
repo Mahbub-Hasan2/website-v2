@@ -49,7 +49,7 @@ export default class LogoSlider extends Component {
             { url: "https://camo.githubusercontent.com/39ec32f470b520d99d99a951e70c33d99c87ac211b44c6b83671e6571b45a0b0/68747470733a2f2f692e696d6775722e636f6d2f5676686b4253732e706e67" },
             { url: "https://camo.githubusercontent.com/6a3b37dc03a5de4c6ed4bce65563cf30753849215d426d4898312f992eec8f84/68747470733a2f2f692e696d6775722e636f6d2f4275496974556c2e706e67" },
             { url: "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" },
-            { url: "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" },
+            // { url: "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" },
             { url: "https://camo.githubusercontent.com/bc74833bcd0871461e8019a56c07d0aa12ab3ad9f8562c223761b4cf7949d8ce/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f3735302f312a5430612d51554e65775a4473797836426b696e6665772e706e67" },
             { url: "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" },
             { url: "https://camo.githubusercontent.com/df1439c289b9cb4558e079a9110731e666976c4f2b6ef387b8fee78ca95375dc/68747470733a2f2f696d672e69636f6e73382e636f6d2f636f6c6f722f3435322f66697265626173652e706e67" },

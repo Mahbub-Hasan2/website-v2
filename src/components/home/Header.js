@@ -39,21 +39,21 @@ const Header = () => {
                     {/* <!-- ... --> */}
                     <div
                         style={{
-                            background: `url(https://www.nicepng.com/png/full/6-66792_png-file-size-watercolour-brush-stroke-paint.png)`,
+                            background: `url(https://i.pinimg.com/564x/2f/ee/7b/2fee7b9db300f3d7932499273b70dfc7.jpg)`,
                             backgroundRepeat: 'no-repeat',
                             backgroundSize: 'cover',
                             backgroundPosition: 'center'
                         }}
                         className=' relative md:col-span-1 col-span-2 md:order-none order-first grid content-center justify-center'
                     >
-                        <div className="sm:h-auto h-48">
-                            <img className='md:h-auto h-full' src={mahbubImg} alt="" />
+                        <div className="sm:w-56 sm:h-auto h-48">
+                            <img className='md:h-full h-full' src={mahbubImg} alt="" />
 
                         </div>
                         <div className="">
                             {/* <Video/> */}
                         </div>
-                        <div className="hidden md:block rounded-full px-10 py-2 absolute -bottom-7 right-0 bg-[#fffdff8c] w-full">
+                        <div className="shadow-md hidden md:block rounded-full px-10 py-2 absolute -bottom-7 right-0 bg-[#fffdff8c] w-full">
                             <LogoSlider/>
                         </div>
                     </div>

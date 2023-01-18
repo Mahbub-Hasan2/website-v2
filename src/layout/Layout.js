@@ -1,11 +1,13 @@
 import React from 'react';
 import Navigation from '../components/shared/Navigation';
 
-const Layout = ({children}) => {
+const Layout = ({ children }) => {
     return (
-        <div>
-            <Navigation/>
-            {children}
+        <div className=''>
+            <Navigation />
+            <div className='md:overflow-auto overflow-hidden'>
+                {children}
+            </div>
         </div>
     );
 };

@@ -1,8 +1,11 @@
 import React from 'react';
+import { BsGithub } from "react-icons/bs";
+import { HiOutlineExternalLink } from "react-icons/hi";
+import { Link } from 'react-router-dom';
 
 const ProjectCard = () => {
     return (
-        <div className='border rounded-lg p-3 bg-white shadow-sm relative'>
+        <div className='group border rounded-lg p-3 bg-white shadow-sm relative'>
             <div className="h-48 overflow-hidden">
                 <img className='h-auto w-full rounded' src="https://developerjillur.me/wp-content/webp-express/webp-images/uploads/2020/02/icecrimefactory-small-min.jpg.webp" alt="" />
 
@@ -35,8 +38,16 @@ const ProjectCard = () => {
                     Custom E-Commerce store having Cart and Checkout feature.
                 </p>
             </div>
-            <div className="absolute top-20 -right-2">
-                Code
+            <div className=" absolute top-14 -right-2 opacity-0 group-hover:opacity-100 transition duration-500 ease-in-out">
+                <div className=''>
+                    <Link className='' title="GitHub" href="/" target="_blank" rel="noopener noreferrer">
+                        <BsGithub className="hover:text-primary  border-r text-4xl bg-white p-1 rounded-full" />
+                    </Link>
+                    <br />
+                    <Link className='text-xl' title="Preview" href="/" target="_blank" rel="noopener noreferrer">
+                        <HiOutlineExternalLink className="hover:text-primary border-r text-4xl bg-white p-1 rounded-full" />
+                    </Link>
+                </div>
             </div>
         </div>
     );

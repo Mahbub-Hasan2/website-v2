@@ -11,11 +11,11 @@ const Navigation = () => {
         <nav className="border-b shadow-md sticky top-0 z-50 w-full bg-white border-gray-200 px-2 sm:px-4 py-2.5 rounded dark:bg-gray-900">
             <div className="container flex flex-wrap items-center justify-between mx-auto">
                 <a href="/" className="flex items-center">
-                    <span className="text-purple-700 font-rubik text-xl font-extrabold">{"<>"}</span>
+                    <span className='text-primary font-inter font-semibold'>{".{/"} Mahbub {"/}"}</span>
+                    {/* <span className="text-purple-700 font-rubik text-xl font-extrabold">{"{"}</span>
                     <span className="text-purple-700 font-rubik text-2xl font-extrabold">Munir Uddin</span>
                     <span className="text-primary font-rubik text-2xl font-extrabold">&nbsp;Mahbub</span>
-                    <span className="text-primary font-rubik text-xl font-extrabold">{"</>"}</span>
-                    {/* <span className="font-poppins text-2xl font-extrabold">&nbsp;Munir Uddin Mahbub</span> */}
+                    <span className="text-primary font-rubik text-xl font-extrabold">{"</>"}</span> */}
                 </a>
                 <button
                     onClick={() => setShowPhoneMenu(!showPhoneMenu)}

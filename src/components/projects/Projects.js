@@ -3,7 +3,7 @@ import ProjectCard from './ProjectCard';
 
 const Projects = () => {
     return (
-        <div className='bg-gray-50 h-screen'>
+        <div className='bg-gray-50 h-full'>
             <header className='container mx-auto px-2 md:py-5 py-2'>
                 <div className="-mx-4 flex flex-wrap justify-center">
                     <div className="w-full md:px-4">

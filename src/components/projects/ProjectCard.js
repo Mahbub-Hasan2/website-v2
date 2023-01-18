@@ -38,7 +38,7 @@ const ProjectCard = () => {
                     Custom E-Commerce store having Cart and Checkout feature.
                 </p>
             </div>
-            <div className=" absolute top-14 -right-2 opacity-0 group-hover:opacity-100 transition duration-500 ease-in-out">
+            <div className="absolute top-14 -right-2 opacity-100 group-hover:opacity-100 sm:opacity-0 transition duration-500 ease-in-out">
                 <div className=''>
                     <Link className='' title="GitHub" href="/" target="_blank" rel="noopener noreferrer">
                         <BsGithub className="hover:text-primary  border-r text-4xl bg-white p-1 rounded-full" />

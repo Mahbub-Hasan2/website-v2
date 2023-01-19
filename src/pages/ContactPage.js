@@ -4,7 +4,7 @@ import Header from '../components/contact/Header';
 
 const ContactPage = () => {
     return (
-        <div className='h-screen bg-[#F4F7FD] grid content-center'>
+        <div className='h-full py-10 bg-[#F4F7FD] grid content-center'>
             <Header />
             <div className=''>
                 <div className="container mx-auto">

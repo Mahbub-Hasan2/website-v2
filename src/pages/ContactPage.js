@@ -1,10 +1,16 @@
 import React from 'react';
-import Contact from '../components/shared/Contact';
+import Contact from '../components/contact/Contact';
+import Header from '../components/contact/Header';
 
 const ContactPage = () => {
     return (
-        <div>
-            <Contact/>
+        <div className='h-screen bg-[#F4F7FD] grid content-center'>
+            <Header />
+            <div className=''>
+                <div className="container mx-auto">
+                    <Contact />
+                </div>
+            </div>
         </div>
     );
 };

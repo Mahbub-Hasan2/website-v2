@@ -11,7 +11,7 @@ module.exports = {
         'rubik': ['Rubik Gemstones', 'cursive']
       },
       colors: {
-        'primary': '#3056D3',
+        'primary': '#1266F1',
       },
     },
   },

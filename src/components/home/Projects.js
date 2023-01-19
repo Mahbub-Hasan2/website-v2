@@ -1,10 +1,11 @@
 import React from 'react';
+import ProjectPage from '../../pages/ProjectPage';
 
 const Projects = () => {
 
     return (
         <div>
-            Project section
+            <ProjectPage/>
         </div>
     );
 };

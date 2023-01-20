@@ -9,7 +9,7 @@ const Blogs = () => {
                     <div className="mb-8 overflow-hidden rounded">
                         <img
                             src="https://cdn.tailgrids.com/2.0/image/application/images/blogs/blog-01/image-01.jpg"
-                            alt="image"
+                            alt="image blog"
                             className="w-full"
                         />
                     </div>
@@ -45,7 +45,7 @@ const Blogs = () => {
                     <div className="mb-8 overflow-hidden rounded">
                         <img
                             src="https://cdn.tailgrids.com/2.0/image/application/images/blogs/blog-01/image-02.jpg"
-                            alt="image"
+                            alt="image a"
                             className="w-full"
                         />
                     </div>
@@ -81,7 +81,7 @@ const Blogs = () => {
                     <div className="mb-8 overflow-hidden rounded">
                         <img
                             src="https://cdn.tailgrids.com/2.0/image/application/images/blogs/blog-01/image-03.jpg"
-                            alt="image"
+                            alt="image s"
                             className="w-full"
                         />
                     </div>

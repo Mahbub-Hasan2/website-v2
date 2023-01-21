@@ -4,6 +4,7 @@ import BlogsPage from "./pages/BlogsPage";
 import ContactPage from "./pages/ContactPage";
 import Home from "./pages/Home";
 import ProjectPage from "./pages/ProjectPage";
+import ServicePage from "./pages/ServicePage";
 import PageNotFound from "./utils/404";
 
 
@@ -15,6 +16,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="blogs" element={<BlogsPage />} />
           <Route path="projects" element={<ProjectPage />} />
+          <Route path="service" element={<ServicePage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path="*" element={<PageNotFound />}></Route>
         </Routes>

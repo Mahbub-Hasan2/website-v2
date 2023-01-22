@@ -35,7 +35,7 @@ const Header = () => {
                             </div>
                         </div>
                     </div>
-                    {/* <!-- ... --> */}
+                    {/* <!-- ...--- --> */}
                     <div
                         style={{
                             background: `url(${bg_mahbub})`,

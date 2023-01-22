@@ -10,7 +10,7 @@ const Header = () => {
     return (
         <div className="bg-[#F6F4F0] md:py-20 py-10">
             <div className='container mx-auto lg:px-0 px-2 md:text-left text-center'>
-                <div class="grid grid-cols-2 gap-4">
+                <div className="grid grid-cols-2 gap-4">
                     <div className='md:col-span-1 col-span-2 grid content-center'>
                         <h3 className='text-2xl font-semibold font-poppins py-2 text-[#F95025]'>Hello, I'm</h3>
                         <h1 className='text-4xl font-bold font-poppins py-1'>Munir Uddin Mahbub</h1>

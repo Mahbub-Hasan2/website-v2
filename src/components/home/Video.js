@@ -57,7 +57,7 @@ const Video = () => {
                                         </button>
                                     </div> */}
                                     {/*body*/}
-                                    <div  onClick={() => setShowModal(true)}  className="relative p-6 flex-auto">
+                                    <div  onClick={() => setShowModal(true)}  className="relative md:p-6 p-1 flex-auto">
                                         <button
                                         title='Close Modal'
                                             className="absolute -top-0 -right-14 bg-white pb-3 px-2 rounded-full border-2 ml-auto text-black opacity-100 float-right text-3xl leading-none font-semibold outline-none focus:outline-none"

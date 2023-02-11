@@ -32,7 +32,9 @@ const Contact = () => {
               <p className="grid content-center">
                 <IoMdMail className='text-xl' />
               </p>
-              <p className='text-base font-inter '>mahbubdev1@gmail.com</p>
+              <p className='text-base font-inter '>
+                <a href="mailto:mahbubdev1@gmail.com" target="_blank" rel="noopener noreferrer">mahbubdev1@gmail.com</a>
+              </p>
             </div>
           </div>
           

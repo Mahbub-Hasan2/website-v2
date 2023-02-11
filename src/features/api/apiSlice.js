@@ -4,51 +4,51 @@ import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 export const apiSlice = createApi({
     reducerPath: 'api',
     baseQuery: fetchBaseQuery({
-        baseUrl: 'https://backend.deerparfum.com',
+        // baseUrl: 'https://backend.deerparfum.com',
         // baseUrl: 'https://deer-perfum-backend.vercel.app',
         // baseUrl: 'https://deer-parfume.herokuapp.com',
         // baseUrl: 'https://deer-perfume1.herokuapp.com',
-        // baseUrl: 'http://localhost:5000',
+        baseUrl: 'http://localhost:5000',
     }),
-    tagTypes: ["products", "coupon", "orders", "sliders"],
+    tagTypes: ["projects"],
     endpoints: (builder) => ({
         
-        getProducts: builder.query({
+        getProjects: builder.query({
             query: (page) => ({
                 url: `/products/dash/?${page}`,
-                headers: { authorization: `Bearer ${JSON.parse(sessionStorage.getItem("accessToken"))}` }
+                // headers: { authorization: `Bearer ${JSON.parse(sessionStorage.getItem("accessToken"))}` }
             }),
-            providesTags: ["products"]
+            providesTags: ["projects"]
 
         }),
-        getProduct: builder.query({
+        getProject: builder.query({
             query: (productId) => `/products/sing/${productId}`
         }),
-        addProduct: builder.mutation({
+        addProject: builder.mutation({
             query: (data) => ({
                 url: "/products",
                 method: "POST",
                 body: data,
                 headers: { authorization: `Bearer ${JSON.parse(sessionStorage.getItem("accessToken"))}` }
             }),
-            invalidatesTags: ["products"]
+            invalidatesTags: ["projects"]
         }),
-        editProduct: builder.mutation({
+        editProject: builder.mutation({
             query: (data) => ({
                 url: `/products/update`,
                 method: "POST",
                 body: data,
                 headers: { authorization: `Bearer ${JSON.parse(sessionStorage.getItem("accessToken"))}` }
             }),
-            invalidatesTags: ["products"]
+            invalidatesTags: ["projects"]
         }),
-        deleteProduct: builder.mutation({
+        deleteProject: builder.mutation({
             query: (id) => ({
                 url: `/products/delete/${id}`,
                 method: "DELETE",
                 headers: { authorization: `Bearer ${JSON.parse(sessionStorage.getItem("accessToken"))}` }
             }),
-            invalidatesTags: ["products"]
+            invalidatesTags: ["projects"]
         }),
         
     }),

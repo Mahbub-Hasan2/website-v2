@@ -16,7 +16,7 @@ const Footer = () => {
                 </div>
             </div>
             <div className="text-center bg-gray-300 py-4">
-                <p className="font-semibold text-lg text-gray-700">© 2022 Copyright: Mahbub Hasan</p>
+                <p className="font-semibold text-lg text-gray-700">© 2022 Copyright: Munir Uddin Mahbub</p>
             </div>
         </div>
     );

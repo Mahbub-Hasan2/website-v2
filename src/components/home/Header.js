@@ -5,10 +5,11 @@ import { AiFillYoutube } from "react-icons/ai";
 import mahbubImg from "../../assets/images/bg.png";
 import bg_mahbub from "../../assets/images/bg_mahbub.jpg";
 import LogoSlider from './LogoSlider';
+import { Link } from 'react-router-dom';
 
 const Header = () => {
     return (
-        <div className="bg-[#F6F4F0] md:py-20 py-10">
+        <div className=" md:py-20 py-10">
             <div className='container mx-auto lg:px-0 px-2 md:text-left text-center'>
                 <div className="grid grid-cols-2 gap-4">
                     <div className='md:col-span-1 col-span-2 grid content-center'>
@@ -21,7 +22,9 @@ const Header = () => {
                             Web Design & Development is my passion, I get deeper to understand client's need & problems. My mission is to satisfy every client and become myself a pro developer to learn new updates every day. You'll get lifetime support in any situation, I Premise that, You'll get Fanatical Support and Absolutely Positively On-time Delivery.
                         </p>
                         <div className="flex md:justify-start justify-center py-4 gap-4">
-                            <button className="py-1.5 px-4 font-poppins text-sm rounded-full text-white bg-[#F64E23]">About Me</button>
+                            <Link to="/contact" >
+                                <button className="py-1.5 px-4 font-poppins text-sm rounded-full text-white bg-[#F64E23]">Contact Me</button>
+                            </Link>
                             <div className='flex gap-1 items-center'>
                                 <a href="https://github.com/mahbub-hasan2" target="_blank" rel="noopener noreferrer" className='rounded-lg text-gray-500 hover:text-gray-800 hover:bg-gray-100 p-1' >
                                     <BsGithub className="text-xl" />
@@ -53,7 +56,7 @@ const Header = () => {
                             {/* <Video/> */}
                         </div>
                         <div className="shadow-md hidden md:block rounded-full px-10 py-2 absolute -bottom-7 right-0 bg-[#fffdff8c] w-full">
-                            <LogoSlider/>
+                            <LogoSlider />
                         </div>
                     </div>
                 </div>

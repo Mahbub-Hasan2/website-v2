@@ -1,5 +1,6 @@
 import React from 'react';
 import { useGetProjectsQuery } from '../../features/api/apiSlice';
+import ProjectCardLoader from '../ui/Loaders/ProjectCardLoader';
 import ProjectCard from './ProjectCard';
 
 const Projects = () => {
@@ -7,7 +8,16 @@ const Projects = () => {
 
     let content = null;
     if (isLoading) {
-        content = <h1>order Loding ...</h1>
+        content = (
+            <div className="grid 2xl:grid-cols-4 lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 md:gap-5 gap-2  md:px-4">
+                <ProjectCardLoader/>
+                <ProjectCardLoader/>
+                <ProjectCardLoader/>
+                <ProjectCardLoader/>
+                <ProjectCardLoader/>
+                <ProjectCardLoader/>
+            </div>
+        )
     }
     if (!isLoading && isError) {
         content = <h2 className=''>There was an error!!</h2>

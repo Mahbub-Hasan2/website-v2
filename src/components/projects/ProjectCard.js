@@ -35,13 +35,13 @@ const ProjectCard = ({ project }) => {
             </div>
             <div className="absolute top-14 -right-2 opacity-100 group-hover:opacity-100 sm:opacity-0 transition duration-500 ease-in-out">
                 <div className=''>
-                    <Link className='' title="GitHub" href={github} target="_blank" rel="noopener noreferrer">
+                    <a className='' title="GitHub" href={github} target="_blank" rel="noopener noreferrer">
                         <BsGithub className="hover:text-primary  border-r text-4xl bg-white p-1 rounded-full" />
-                    </Link>
+                    </a>
                     <br />
-                    <Link className='text-xl' title="Preview" href={liveLink === 'nan' ? liveLink2 : liveLink} target="_blank" rel="noopener noreferrer">
+                    <a className='text-xl' title="Preview" href={liveLink === 'nan' ? liveLink2 : liveLink} target="_blank" rel="noopener noreferrer">
                         <HiOutlineExternalLink className="hover:text-primary border-r text-4xl bg-white p-1 rounded-full" />
-                    </Link>
+                    </a>
                 </div>
             </div>
         </div>

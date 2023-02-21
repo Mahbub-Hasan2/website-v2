@@ -1,7 +1,7 @@
 import React from 'react';
-import { BsGithub } from "react-icons/bs";
 import { HiOutlineExternalLink } from "react-icons/hi";
-import { Link } from 'react-router-dom';
+import PopupForPrivate from './PopupForPrivate';
+import { BsGithub } from "react-icons/bs";
 
 const ProjectCard = ({ project }) => {
 
@@ -16,7 +16,7 @@ const ProjectCard = ({ project }) => {
             </div>
             <div className="grid grid-cols-8 py-2 content-center">
                 <div className="col-span-1 grid content-center">
-                    <img className='rounded-full h-8 w-8' src="https://avatars.githubusercontent.com/u/67515174?v=4" alt="" />
+                    <img className='rounded-full h-8 w-8' src={(liveLink === 'nan' ? liveLink2 : liveLink) + '/favicon.ico'} alt="" />
                 </div>
                 <div className="col-span-7 grid content-center">
                     <h3 className="text-base text-gray-700 font-semibold font-inter">{projectName}</h3>
@@ -35,9 +35,15 @@ const ProjectCard = ({ project }) => {
             </div>
             <div className="absolute top-14 -right-2 opacity-100 group-hover:opacity-100 sm:opacity-0 transition duration-500 ease-in-out">
                 <div className=''>
-                    <a className='' title="GitHub" href={github} target="_blank" rel="noopener noreferrer">
-                        <BsGithub className="hover:text-primary  border-r text-4xl bg-white p-1 rounded-full" />
-                    </a>
+                    {github === 'private' ?
+                        <PopupForPrivate github={github} />
+                        :
+                        <a className='' title="GitHub" href={github} target="_blank" rel="noopener noreferrer">
+                            <BsGithub className="hover:text-primary  border-r text-4xl bg-white p-1 rounded-full" />
+                        </a>
+                    }
+
+
                     <br />
                     <a className='text-xl' title="Preview" href={liveLink === 'nan' ? liveLink2 : liveLink} target="_blank" rel="noopener noreferrer">
                         <HiOutlineExternalLink className="hover:text-primary border-r text-4xl bg-white p-1 rounded-full" />

@@ -14,7 +14,7 @@ const Header = () => {
                 <div className="grid grid-cols-2 gap-4">
                     <div className='md:col-span-1 col-span-2 grid content-center'>
                         <h3 className='text-2xl font-semibold font-poppins py-2 text-[#F95025]'>Hello, I'm</h3>
-                        <h1 className='text-4xl font-bold font-poppins py-1'>Munir Uddin Mahbub</h1>
+                        <h1 className=' text-xl lg:text-4xl font-bold font-poppins py-1'>Munir Uddin Mahbub</h1>
                         <h5 className="text-lg font-poppins font-semibold py-2">
                             Full MERN-Stack <span className="text-[#01b944]">Web Developer</span> Form <span className="text-purple-500">Bangladash</span>
                         </h5>

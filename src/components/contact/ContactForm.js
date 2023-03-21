@@ -18,10 +18,10 @@ const ContactForm = () => {
         setLoading(true);
         emailjs
             .sendForm(
-                "service_wcwslxb", // email-js service-Id (here use google)
-                "template_v42m1yb", // email-js template Id
+                "service_jfpzp9a", // email-js service-Id (here use google)
+                "template_1d74zxa", // email-js template Id
                 e.target,
-                "8mfha8J-lEJgleTqT" // email-js user Id
+                "tj4zchgaAjf2dL760" // email-js user Id
             )
             .then(
                 (result) => {

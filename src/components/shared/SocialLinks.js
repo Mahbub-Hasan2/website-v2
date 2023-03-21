@@ -13,7 +13,7 @@ const SocialLinks = () => {
                 </button>
             </a>
 
-            <a href="https://web.facebook.com/mahbubdev2" target="_blank" rel="noopener noreferrer">        <button className="p-2 m-2 bg-[#0C86EE] rounded-full shadow-lg">
+            <a href="https://web.facebook.com/MunirUddinMahbub" target="_blank" rel="noopener noreferrer">        <button className="p-2 m-2 bg-[#0C86EE] rounded-full shadow-lg">
                 <FaFacebookF className='text-xl text-white' />
             </button>
             </a>

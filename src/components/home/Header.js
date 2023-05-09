@@ -1,15 +1,17 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { BsGithub } from "react-icons/bs";
 import { AiFillLinkedin } from "react-icons/ai";
 import { AiFillYoutube } from "react-icons/ai";
-import mahbubImg from "../../assets/images/bg.png";
-import bg_mahbub from "../../assets/images/bg_mahbub.jpg";
+import mahbubImg from "../../assets/images/bg_mahbub (8).png";
 import LogoSlider from './LogoSlider';
 import { Link } from 'react-router-dom';
 
 const Header = () => {
+    useEffect(() => {
+        document.title = "Munir Uddin Mahbub | Full MERN-Stack Web Developer || munir uddin mahbub, Handsome boy, handsome boy in the Bangladesh handsome boy in bd, handsome boy in bangladash talented boy"
+    }, [])
     return (
-        <div className=" md:py-20 py-10">
+        <div className=" md:pb-20 pb-10">
             <div className='container mx-auto lg:px-0 px-2 md:text-left text-center'>
                 <div className="grid grid-cols-2 gap-4">
                     <div className='md:col-span-1 col-span-2 grid content-center'>
@@ -40,16 +42,12 @@ const Header = () => {
                     </div>
                     {/* <!-- ...--- --> */}
                     <div
-                        style={{
-                            background: `url(${bg_mahbub})`,
-                            backgroundRepeat: 'no-repeat',
-                            backgroundSize: 'cover',
-                            backgroundPosition: 'center'
-                        }}
+            
                         className=' relative md:col-span-1 col-span-2 md:order-none order-first grid content-center justify-center'
                     >
-                        <div className="sm:w-56 sm:h-auto h-48">
-                            <img className='md:h-full h-full' src={mahbubImg} alt="" />
+                        <div className="w-full h-full">
+                            <img className='md:h-full h-full w-full object-cover' src={mahbubImg} alt="munir uddin mahbub, Handsome boy, handsome boy in the Bangladesh handsome boy in bd, handsome boy in bangladash talented boy" />
+                            {/* <img className='md:h-full h-full w-full object-cover' src={mahbub} alt="" /> */}
 
                         </div>
                         <div className="">

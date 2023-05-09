@@ -57,7 +57,7 @@ const Navigation = () => {
                         </div>
                         <div className="flex items-center ml-4">
                             <a
-                                href="http://"
+                                href="https://drive.google.com/file/d/1zsPsX3IMfcf1EacJMU6U5_M-H6pSLrO3/view?usp=sharing"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className='bg-primary text-white py-2 px-4 rounded-lg font-poppins hover:bg-blue-800'

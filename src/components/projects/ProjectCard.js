@@ -1,7 +1,5 @@
 import React from 'react';
-import { HiOutlineExternalLink } from "react-icons/hi";
-import PopupForPrivate from './PopupForPrivate';
-import { BsGithub } from "react-icons/bs";
+import ProjectViewPoup from './ProjectViewPoup';
 
 const ProjectCard = ({ project }) => {
 
@@ -10,9 +8,16 @@ const ProjectCard = ({ project }) => {
 
     return (
         <div className='group border rounded-lg p-3 bg-white shadow-sm relative'>
-            <div className="h-48 overflow-hidden">
+            <div className="relative group h-48 overflow-hidden">
                 <img className='h-auto w-full rounded' src={photo} alt={"Munir Uddin Mahbub ||" + title} />
-
+                <div className='absolute group-hover:block  top-0 left-0 w-full h-full bg-slate-900 bg-opacity-70'>
+                    <div className='flex items-center justify-center h-full'>
+                        {/* <Link to={`/project/${descriptionId}`} className=''> */}
+                            <ProjectViewPoup descriptionId={descriptionId} />
+                        {/* </Link> */}
+                        
+                    </div>
+                </div>
             </div>
             <div className="grid grid-cols-8 py-2 content-center">
                 <div className="col-span-1 grid content-center">

@@ -109,11 +109,16 @@ const ProjectViewPoup = ({ descriptionId }) => {
 
 
     return (
-        <div className="col-span-1">
-            {/* // <!-- Modal toggle --> */}
-            <button onClick={() => setModal(!modal)} className="flex mt-2 gap-3 items-center border-2 border-primary px-5 py-1.5 rounded-full font-semibold text-primary" type="button">
-                <HiOutlineExternalLink className="" />  view details
-            </button>
+        <div className="w-full h-full">
+            <div className='absolute hidden group-hover:block  top-0 left-0 w-full h-full bg-slate-900 bg-opacity-70'>
+                <div className='flex items-center justify-center h-full'>
+                    {/* // <!-- Modal toggle --> */}
+                    <button onClick={() => setModal(!modal)} className="flex mt-2 gap-3 items-center border-2 border-primary px-5 py-1.5 rounded-full font-semibold text-primary" type="button">
+                        <HiOutlineExternalLink className="" />  view details
+                    </button>
+
+                </div>
+            </div>
 
             {/* // <!-- Main modal --> */}
             <div className={`fixed flex justify-center top-0 left-0 right-0 z-50 ${modal ? "hidden" : 'block'} w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-[calc(100%-1rem)] max-h-full bg-gray-800 bg-opacity-50`}>

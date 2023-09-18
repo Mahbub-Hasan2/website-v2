@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Projects from '../components/projects/Projects';
 import Header from '../components/projects/Header';
 import { useLocation } from 'react-router-dom';

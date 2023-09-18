@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Contact from '../components/contact/Contact';
 import Header from '../components/contact/Header';
 import { useLocation } from 'react-router-dom';

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import Blogs from "../components/blog/Blogs";
 import { BsStackOverflow } from "react-icons/bs";
 import { FaDev } from "react-icons/fa";
@@ -12,7 +12,7 @@ const BlogsPage = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
-  
+
   return (
     <div>
       <section className="pt-5 pb-10 lg:pt-10 lg:pb-10">

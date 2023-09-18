@@ -1,10 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 import ProjectViewPoup from './ProjectViewPoup';
 
 const ProjectCard = ({ project }) => {
 
     const { title, video, photo, projectUrl, descriptionId } = project;
 
+
+    const [imageError, setImageError] = useState(false);
+
+    const handleImageError = () => {
+        setImageError(true);
+    };
 
     return (
         <div className='group border rounded-lg p-3 bg-white shadow-sm relative'>
@@ -16,7 +22,12 @@ const ProjectCard = ({ project }) => {
             </div>
             <div className="grid grid-cols-8 py-2 content-center">
                 <div className="col-span-1 grid content-center">
-                    <img className='rounded-full h-8 w-8' src={(projectUrl === 'null' ? projectUrl : projectUrl) + '/favicon.ico'} alt="" />
+                    {imageError ? (
+                        <img className='rounded-full h-8 w-8' src={(projectUrl === 'null' ? projectUrl : projectUrl) + '/fav.png'} alt="" />
+
+                    ) : (
+                        <img onError={handleImageError} className='rounded-full h-8 w-8' src={(projectUrl === 'null' ? projectUrl : projectUrl) + '/favicon.ico'} alt="" />
+                    )}
                 </div>
                 <div className="col-span-7 grid content-center">
                     <h3 className="text-base text-gray-700 font-semibold font-inter">{title}</h3>

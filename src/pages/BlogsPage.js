@@ -3,9 +3,16 @@ import Blogs from "../components/blog/Blogs";
 import { BsStackOverflow } from "react-icons/bs";
 import { FaDev } from "react-icons/fa";
 import { SiMedium } from "react-icons/si";
+import { useLocation } from "react-router-dom";
 
 
 const BlogsPage = () => {
+
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  
   return (
     <div>
       <section className="pt-5 pb-10 lg:pt-10 lg:pb-10">
@@ -28,7 +35,7 @@ const BlogsPage = () => {
                 </div>
                 <div className="lg:col-span-5 col-span-10 px-4 flex justify-center items-center">
                   <div className="overflow-x-hidden container-snap border-b">
-                    
+
                     <a
                       href="https://mahbub1.medium.com"
                       target="_blank"

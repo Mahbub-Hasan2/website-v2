@@ -32,7 +32,7 @@ export default function Home() {
           <p className="font-poppins text-xl font-semibold text-[#C93A12]">Hello, I'm</p>
           <h1 className="mt-1 font-poppins text-4xl font-bold text-gray-900 lg:text-5xl">{profile.name}</h1>
           <p className="mt-3 font-poppins text-lg font-semibold text-gray-800">
-            Full-stack web developer from <span className="text-purple-700">Bangladesh</span>, based in Doha, Qatar
+            Full-stack web developer from <span className="text-purple-700">Bangladesh</span>, living in {profile.location}
           </p>
           <p className="mt-4 text-gray-600">
             I build websites, web apps and online stores with React, Next.js and Node.js. I founded{" "}

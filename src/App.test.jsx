@@ -74,6 +74,12 @@ it("closes the phone menu after choosing a page", () => {
   expect(screen.getByRole("link", { name: "Services" })).toHaveAttribute("aria-current", "page");
 });
 
+it("shows the personal number and both places on the contact page", () => {
+  open("/contact");
+  expect(screen.getByRole("link", { name: "+974 6601 7230" })).toHaveAttribute("href", "tel:+97466017230");
+  expect(screen.getByText(/Lives in Doha, Qatar/)).toHaveTextContent("From Habiganj, Sylhet, Bangladesh");
+});
+
 describe("contact form", () => {
   const fill = (values) => {
     open("/contact");

@@ -20,14 +20,17 @@ const Contact = () => {
               <p className="grid content-center">
                 <MdLocationOn className='text-xl' aria-hidden="true" />
               </p>
-              <p className='text-base font-inter '>{profile.location}</p>
+              <p className='text-base font-inter '>
+                Lives in {profile.location}
+                <span className="block text-sm">From {profile.hometown}</span>
+              </p>
             </div>
             <div className="flex gap-3 mb-2 text-gray-600 hover:text-primary">
               <p className="grid content-center">
                 <IoCall className='text-xl' aria-hidden="true" />
               </p>
               <p className='text-base font-inter '>
-                <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer">{profile.phone} (WhatsApp)</a>
+                <a href={`tel:${profile.phone.replace(/\s/g, "")}`}>{profile.phone}</a>
               </p>
             </div>
             <div className="flex gap-3 text-gray-600 hover:text-primary">

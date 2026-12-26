@@ -4,8 +4,10 @@ export const profile = {
   name: "Munir Uddin Mahbub",
   role: "Full-Stack Web Developer",
   location: "Doha, Qatar",
-  phone: "+974 7108 3700",
-  whatsapp: "https://wa.me/97471083700",
+  hometown: "Habiganj, Sylhet, Bangladesh",
+  // Personal number. The Axivy business number is only on the Axivy website.
+  phone: "+974 6601 7230",
+  whatsapp: "https://wa.me/97466017230",
   resume: "https://drive.google.com/file/d/1zsPsX3IMfcf1EacJMU6U5_M-H6pSLrO3/view?usp=sharing",
 };
 

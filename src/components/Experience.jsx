@@ -1,3 +1,5 @@
+import Picture from "./Picture.jsx";
+
 const work = [
   ["Zawiyah Foundation", "Full-stack developer, internship", "Mar 2021 - Dec 2021"],
   ["Payra Soft", "Full-stack developer, internship", "Jan 2021 - Feb 2021"],
@@ -24,11 +26,19 @@ const List = ({ title, items }) => (
   </div>
 );
 
+const Start = () => (
+  <figure className="flex items-center gap-4 md:col-span-2">
+    <Picture src="/images/mahbub.webp" alt="Munir Uddin Mahbub a few years ago" className="w-24 sm:w-28" />
+    <figcaption className="text-sm text-gray-600">Me when I started coding.</figcaption>
+  </figure>
+);
+
 export default function Experience() {
   return (
     <div className="grid gap-6 md:grid-cols-2 md:gap-8">
       <List title="Work" items={work} />
       <List title="Courses" items={courses} />
+      <Start />
     </div>
   );
 }

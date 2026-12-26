@@ -31,7 +31,7 @@ const person = JSON.stringify({
   name: profile.name,
   jobTitle: profile.role,
   url: SITE_URL,
-  image: `${SITE_URL}/images/mahbub.webp`,
+  image: `${SITE_URL}/images/mahbub-now.webp`,
   worksFor: { "@type": "Organization", name: "Axivy", url: "https://axivy.vercel.app" },
   sameAs: [links.github, links.linkedin, links.medium, links.devto, links.youtube],
 });

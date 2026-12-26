@@ -1,4 +1,9 @@
 {
+  "/images/avatar-now.webp": {
+    "width": 420,
+    "height": 420,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQABAABABoJQBOgCG8G7RBiwAA/tNsJlXK/X9Tur9ySYYN3KYXXLEC8itzDrSEJdxUUuB4ep/kp9wAAAA="
+  },
   "/images/avatar.webp": {
     "width": 112,
     "height": 112,
@@ -32,6 +37,11 @@
     "width": 1100,
     "height": 688,
     "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABwAgCdASoQAAoABABoJQBOgUwCevMuXUr4yFAAAPa9dfizX2jTMxvJ1nTfJCgtOTdBt+4gqYN/EG6pOXcY63HU8DgqqmjMCqoFOfF85ViG9ly/BgYl2q+vj3kx/yanx/XV7iqrWZ0UB18EEX1IZuUAAAA="
+  },
+  "/images/mahbub-now.webp": {
+    "width": 800,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoQABMAPxF0slCsJqSisAgBgCIJQBUehDwBq+6CI6l2EsAA/ot6KtCugwXOKtli+PDTdglJhQcxHXeGRmHTzbeufl59VzqK+9Ny804AAAA="
   },
   "/images/mahbub.webp": {
     "width": 472,

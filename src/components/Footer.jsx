@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="border-t bg-gray-50 text-center">
       <div className="wrap py-10">
-        <Picture src="/images/avatar.webp" alt="" className="mx-auto h-14 w-14 rounded-full" />
+        <Picture src="/images/avatar-now.webp" alt="" className="mx-auto h-14 w-14 rounded-full" />
         <p className="py-3 font-poppins text-xl font-semibold text-gray-800">{profile.name}</p>
         <SocialLinks className="justify-center" />
       </div>

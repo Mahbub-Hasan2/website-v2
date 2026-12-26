@@ -62,9 +62,9 @@ export default function Home() {
         </div>
         <Picture
           priority
-          src="/images/mahbub.webp"
+          src="/images/mahbub-now.webp"
           alt="Portrait of Munir Uddin Mahbub"
-          className="order-first mx-auto w-40 sm:w-52 md:order-none md:w-full md:max-w-sm"
+          className="order-first mx-auto w-40 rounded-2xl sm:w-52 md:order-none md:w-72 lg:w-80"
         />
       </section>
 

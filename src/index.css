@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-primary;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-6xl px-4;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2.5 font-poppins text-sm font-semibold transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-primary text-white hover:bg-blue-800;
+  }
+  .btn-outline {
+    @apply btn border border-gray-300 bg-white text-gray-800 hover:border-primary hover:text-primary;
+  }
+  .tag {
+    @apply rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-800;
+  }
+}

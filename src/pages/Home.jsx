@@ -1,5 +1,6 @@
 import { HiArrowRight } from "react-icons/hi";
 import { Link } from "react-router-dom";
+import Picture from "../components/Picture.jsx";
 import PostList from "../components/PostList.jsx";
 import ProjectCard from "../components/ProjectCard.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
@@ -51,11 +52,10 @@ export default function Home() {
           </div>
           <SocialLinks only={["GitHub", "LinkedIn", "Medium", "YouTube"]} className="mt-6 justify-center md:justify-start" />
         </div>
-        <img
+        <Picture
+          priority
           src="/images/mahbub.webp"
           alt="Portrait of Munir Uddin Mahbub"
-          width="472"
-          height="528"
           className="order-first mx-auto w-64 md:order-none md:w-full md:max-w-md"
         />
       </section>
@@ -75,7 +75,7 @@ export default function Home() {
       </section>
 
       <section className="wrap grid items-center gap-10 py-16 md:grid-cols-[1fr_2fr]">
-        <img src="/images/axivy-logo.webp" alt="Axivy" width="400" height="200" loading="lazy" className="mx-auto w-64" />
+        <Picture src="/images/axivy-logo.webp" alt="Axivy" className="mx-auto w-64" />
         <div>
           <p className="font-poppins text-sm font-bold uppercase tracking-wide text-gray-500">My agency</p>
           <h2 className="font-poppins text-3xl font-bold text-gray-900">Axivy: every enquiry gets answered</h2>
@@ -113,6 +113,16 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      <section className="bg-primary py-14 text-center text-white">
+        <div className="wrap">
+          <h2 className="font-poppins text-3xl font-bold">Have a project in mind?</h2>
+          <p className="mx-auto mt-3 max-w-xl">Tell me what you need. I read every message myself.</p>
+          <Link to="/contact" className="btn mt-6 bg-white text-primary hover:bg-gray-100">
+            Contact me
+          </Link>
+        </div>
+      </section>
     </>
   );
 }

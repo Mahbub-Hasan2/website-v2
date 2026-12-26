@@ -1,0 +1,131 @@
+{
+  "/images/avatar.webp": {
+    "width": 112,
+    "height": 112,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQAgCdASoQABAABABoJagCdAYwTSX3x4NaO+gA/u/UcdDNlrJjp3J0YgtzexFwLnKU8BCskt00xoT731wx0OyPN1Lm69sFXmJB47esgVQIkfDUmWh+BG4spZTdn3msuye0TCEtrdHvUTewAAA="
+  },
+  "/images/axivy-logo.webp": {
+    "width": 400,
+    "height": 200
+  },
+  "/images/axivy.webp": {
+    "width": 1100,
+    "height": 688,
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAoABABoJZwAAxPwq5GUAAD+6zHFyiKrN71Z/SjMvlKfuqLibn8l9ONx2IWbvlCzCAAA"
+  },
+  "/images/deen-first-gate.webp": {
+    "width": 480,
+    "height": 1039,
+    "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASoQACMAPw1sr1AsJaQitVgIAYAhiWMAwcwWVwKN3pKELQ6Jw6es1/AA/tyFJqnglIUEkr51AKnWIEoMQuay5KBrmAQa8DiY7deXC3K+OveMDTOCXkx/8dnbx0I1K8T8fOtS5q8Skvf6tAi/k1XflEUfn7zWQWxDnjFcAA=="
+  },
+  "/images/deen-first-quran.webp": {
+    "width": 480,
+    "height": 1648,
+    "blur": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAACwBQCdASoQADcAPxF4q1AsJ6OisBgMAYAiCWUAyRMuIHaTtm1wIcJzMT6f3F4u8I8gEBYHugAA/u2NluHHLMfEx1nFbMjNpUHwkrBeAsMT+DWAsDrPX11147v/GVU8nEJXG2V40Cv0+RjJqmUId7Vr6JkiaGtwQIoVZwpDPtCTyCJM9QOagKtVDW5GY1klYjnMeJv1CZkWTlsGe2PIfm5bEKHAvy+fZ9YRvJpBVfsWA200CtZTAtTFcHPSGlRnKHAWfigMM8AAAA=="
+  },
+  "/images/deen-first-today.webp": {
+    "width": 480,
+    "height": 1039,
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoQACMAPv1oqlArJiQitUgBYB+JQbYArUAmDAyvgEp8/HNxee2gAP7tbpfcN874Vd+1ZEhCZ1KUqy7BXCOkWAHUlzxVxxCZiI0S+/tQnceMfigTnr8ppdkOsMDa7n/l2cEIFASfoqO83/xwonNXWbhrII6CghUW0XZG9J95LEtuWLIZn/CyosoA"
+  },
+  "/images/deen-first.webp": {
+    "width": 1100,
+    "height": 688,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABwAgCdASoQAAoABABoJQBOgUwCevMuXUr4yFAAAPa9dfizX2jTMxvJ1nTfJCgtOTdBt+4gqYN/EG6pOXcY63HU8DgqqmjMCqoFOfF85ViG9ly/BgYl2q+vj3kx/yanx/XV7iqrWZ0UB18EEX1IZuUAAAA="
+  },
+  "/images/mahbub.webp": {
+    "width": 472,
+    "height": 528,
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABIAPxFysFAsJqSisAgBgCIJZgC7ICXB1BnfcdNzkVZN1AD+7WANg0MoMdcTnZiWOTVL+VZEsC7iokFDlsaUV194LESS4b8MCWZzPsqXj884Xz+jBxyNAOvjdLB2loatWTdc5jigt4GlGqNH0zt7V4krhBQrgAA="
+  },
+  "/images/projects/deerparfum-orders.webp": {
+    "width": 1000,
+    "height": 656,
+    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQAAoABABoJQBOj+ADCTnyRVwAAP7wGyaAiNk1F3iWNc5pjBcGpTDY6zWPUEyDW3r3BGgAAAA="
+  },
+  "/images/projects/deerparfum-products.webp": {
+    "width": 1000,
+    "height": 662,
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAgCdASoQAAsABABoJYwCdH8AGDOxUGwAAP7wGz5/QBS9363WaojmkiUvUF8oggAAAA=="
+  },
+  "/images/projects/deerparfum.webp": {
+    "width": 1000,
+    "height": 748,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAwABABoJagCdAERBjtJdIkAAP7oADLoOf5O2yFoYyhffatyuumLkkqq5YZFPGybGcdooZ2szzDCjFn0GGD+rBYyqWsh4T/QaYm6lPmLNmBq0OXhLjvZ48AAAA=="
+  },
+  "/images/projects/gari-qatar.webp": {
+    "width": 1000,
+    "height": 550,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAkABABoJYgAAvkRkmNNgAD+6JQ39KIKTBrt9wDmU1/iWnYV436Bhd6zyJygNsdVdoy52/VnSu528TFn+aq9/FBlmK0AAAA="
+  },
+  "/images/projects/qiftly.webp": {
+    "width": 1000,
+    "height": 625,
+    "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoQAAoABABoJZwAAucPXbwAAP7zi3+SlIj10OcO+7VUDtAkHusLoAAA"
+  },
+  "/images/projects/sahara-about.webp": {
+    "width": 1000,
+    "height": 1172,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoQABMAPxFwsFAsJiSisAgBgCIJZwAAW+pwuEwAxi4AAP7h4z3TNX63pXb5bs+nEyUL9GhucX9UyUkmHOYZGIAUvEsudeMFHolxEr0QC80BZcMLU/v1rYA4AAA="
+  },
+  "/images/projects/sahara-features.webp": {
+    "width": 1000,
+    "height": 750,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAwABABoJYwCw7DFcTLOoAD+8oQnbEpub1hPdNwyH2CiLDjQPQ3aLlsUVacazmSTtoUqe8IGKvvHM1AxH0AA"
+  },
+  "/images/projects/sahara.webp": {
+    "width": 1000,
+    "height": 625,
+    "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAABwAQCdASoQAAoABABoJZ2DrAGIAAD+8TUGSqDSwwQ5gvkPJF49oKcxSNZW84d62ucReCAA"
+  },
+  "/images/projects/tasty-food-about.webp": {
+    "width": 1000,
+    "height": 952,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAA8ABABoJZwAAuVN8vus/KAA/qN+W9O0bcCHoCQO8sM3wkJPc1urN1At9QPv+ZZilFcl8Acp5zOmFz6JfgGQrLGHvzRJOnusnoN7HteoAA=="
+  },
+  "/images/projects/tasty-food-chefs.webp": {
+    "width": 1000,
+    "height": 952,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAQCdASoQAA8ABABoJZQAAudjpRkXsAD+7j1X1QI1zUQHYFT9tm326tKrvO0K3l1nLtib4tVrVkiCWCGME7DyfkkROGI9I37s3LLtwgsqB2V7V7efZ5Q95jjglAB+1pSu6tgA"
+  },
+  "/images/projects/tasty-food.webp": {
+    "width": 1000,
+    "height": 931,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAA8ABABoJYwCdAEfbipMGLMFAAD+9ERQ1QV8lieQvkv3+or+Ud40uE/xz1tbzzf/JBCIAuubP4N3sWLI7YfNrrNAY8iiujP1R3oxBiZeLuhG9AA="
+  },
+  "/images/projects/zawiyah-resources.webp": {
+    "width": 1000,
+    "height": 554,
+    "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoQAAkABABoJaQAAxZgs/NMgAD+84sDpvfRA/nqUyc6qN6y37oAAAAA"
+  },
+  "/images/projects/zawiyah-urdu.webp": {
+    "width": 999,
+    "height": 460,
+    "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACQAQCdASoQAAcABABoJagAAuZugaAA/pG6+GTb3Mp6mx+lWVDY1IzXKP/PE7hsXONvmsDQcAA="
+  },
+  "/images/projects/zawiyah-wellness.webp": {
+    "width": 1000,
+    "height": 1000,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQABAABABoJZQAAudnGZJw0AD+J5/AJC0Jkghy/S+AsvwE3bV9QR7dD2OeSnzLi8AUl8vGbz+/LeVRaG4Pl8lNQf/qtsfcmPzJ4NRdYAA="
+  },
+  "/images/projects/zawiyah.webp": {
+    "width": 1000,
+    "height": 625,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAoABABoJagAAuagJ9HQAAD945Px8ZVDE3FOdHT4HTqy70yprTB7u9i6EqCysMmwJfwgcxmkHO4q88FdTBwA"
+  },
+  "/images/restaurant-os-menu.webp": {
+    "width": 560,
+    "height": 1077,
+    "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBACdASoQAB8APxF8tFGsKCUisAgBgCIJYgDImYx4tc8dVAYX6UL5IAD+zfbV1Y9Esn/cM/cdXiqrn69YA75/+J4dTIW+8ytBZur5ELjKVRn7xKaibt7U4Y2kcQPjpyOON6axD5LdbOlT7NC+05hir9kWUIt5urDPgF9jlsP9i0EqSpYzYJp+DJwlKL59qUlkOYJXDGrGs6xsdQyJ4O7Ek0UgAAAA"
+  },
+  "/images/restaurant-os.webp": {
+    "width": 1100,
+    "height": 688,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAoABABoJZAAAtxZvf0AAP7009EZAFjKue6frknA/33qRxxIxo2Y+D9EwR2K6P8Lt7bkS8pYAA=="
+  },
+  "/images/video-poster.webp": {
+    "width": 900,
+    "height": 506,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAkABABoJbACdAELhr3KAuAgAAD+8zhKcEgL5N18zf3N/mG0AwPQNWdluqugOe9vZ04yBA94rPDNwLqWFWBWARv4jMcaLQAAAA=="
+  }
+}

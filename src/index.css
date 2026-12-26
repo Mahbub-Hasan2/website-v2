@@ -1,3 +1,8 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource/poppins/latin-500.css";
+@import "@fontsource/poppins/latin-600.css";
+@import "@fontsource/poppins/latin-700.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

@@ -1,5 +1,5 @@
-const cloud = (id) => `https://res.cloudinary.com/doyfzufq3/image/upload/${id}.png`;
-const shots = (name, ids) => ids.map((id, i) => ({ src: cloud(id), alt: `${name}, screenshot ${i + 1}` }));
+// Pictures live in public/images. After adding one, run `npm run images`.
+const shot = (name) => `/images/projects/${name}.webp`;
 
 // category: "Product" | "Client work" | "GitHub"
 // backendId: the same project in the old dashboard API, so it is not listed twice.
@@ -72,6 +72,7 @@ export const projects = [
     title: "Gari Qatar",
     category: "Product",
     summary: "My own car accessories store. Customers browse products and order on WhatsApp.",
+    image: shot("gari-qatar"),
     live: "https://qiftlyauto.vercel.app",
     github: "https://github.com/Mahbub-Hasan2/car-accessories",
     skills: ["Next.js", "React", "Tailwind CSS", "Google Sheets"],
@@ -89,13 +90,12 @@ export const projects = [
     category: "Client work",
     backendId: "65004d12c918a69804670bc7",
     summary: "A wellness platform with daily tasks, learning resources and an admin dashboard.",
-    image: cloud("v1694518278/i32va1whxuqrqbuyniei"),
-    gallery: shots("Zawiyah Foundation", [
-      "v1694518264/prkgao7myrpjqwedvxkq",
-      "v1694518300/qesvfsgvs8r31x9mkwp1",
-      "v1694518312/hna3drernlp1x7gxuxeh",
-      "v1694518324/hjwtbttkybw7111vsq8b",
-    ]),
+    image: shot("zawiyah"),
+    gallery: [
+      { src: shot("zawiyah-wellness"), alt: "Wellness Club landing page" },
+      { src: shot("zawiyah-resources"), alt: "Resources page with PDF guides and videos" },
+      { src: shot("zawiyah-urdu"), alt: "Home page in Urdu" },
+    ],
     live: "https://zawiyah-frontend.vercel.app",
     skills: ["React", "Node.js", "Express", "MongoDB", "Firebase"],
     problem:
@@ -114,13 +114,11 @@ export const projects = [
     category: "Client work",
     backendId: "65084aae07c6bd74b6c02849",
     summary: "An online store for a Dubai-based client, made for customers in Bangladesh.",
-    image: cloud("v1695041326/s9bkd8pbpzlhmpc5limp"),
-    gallery: shots("Deerparfum", [
-      "v1695041348/jiooby9ca8chfhqxpo2v",
-      "v1695041355/pmcm8x6artjnoqkjbekh",
-      "v1695041361/zowzuqc5ckcrzlpuwesq",
-      "v1695041366/lvhoqmlqpbmvbkc4b0fw",
-    ]),
+    image: shot("deerparfum"),
+    gallery: [
+      { src: shot("deerparfum-products"), alt: "Dashboard: list of products" },
+      { src: shot("deerparfum-orders"), alt: "Dashboard: list of orders, with customer details blurred" },
+    ],
     note: "The business has since closed, so the website is no longer online.",
     skills: ["React", "Redux", "Node.js", "Express", "MongoDB", "JWT"],
     problem:
@@ -137,7 +135,11 @@ export const projects = [
     title: "Sahara",
     category: "GitHub",
     summary: "A responsive website for a platform that helps small shops in Indonesia reach more customers.",
-    image: "/images/sahara.webp",
+    image: shot("sahara"),
+    gallery: [
+      { src: shot("sahara-features"), alt: "Section that explains the app features" },
+      { src: shot("sahara-about"), alt: "Mission and vision on the About page" },
+    ],
     live: "https://sahara-frontend.vercel.app",
     github: "https://github.com/Mahbub-Hasan2/sahara-frontend",
     skills: ["Next.js", "React", "CSS"],
@@ -154,6 +156,7 @@ export const projects = [
     title: "Qiftly",
     category: "GitHub",
     summary: "The storefront of an online gift shop in Qatar, with Shopify behind it.",
+    image: shot("qiftly"),
     github: "https://github.com/Mahbub-Hasan2/qiftly",
     skills: ["Next.js", "Shopify", "Tailwind CSS", "Framer Motion"],
     problem: "A gift shop needs its own look and checkout steps while keeping products and orders in Shopify.",
@@ -170,8 +173,11 @@ export const projects = [
     category: "GitHub",
     backendId: "65085d5c80b289c1406351ca",
     summary: "A recipe website with chef profiles, login and favourites.",
-    image: cloud("v1695046792/ii6vyvhwfkc8jilayvqg"),
-    gallery: shots("Tasty Food", ["v1695046437/zdmmnqw2bgrwgt3ykg9x", "v1695046549/xwwkxs3uzcg3upbaaxxb"]),
+    image: shot("tasty-food"),
+    gallery: [
+      { src: shot("tasty-food-chefs"), alt: "List of chefs with their recipes" },
+      { src: shot("tasty-food-about"), alt: "About page" },
+    ],
     live: "https://cozy-hamster-e2b2fd.netlify.app",
     github: "https://github.com/Mahbub-Hasan2/tasty-food-client",
     skills: ["React", "Node.js", "Express", "MongoDB", "Firebase", "Tailwind CSS"],

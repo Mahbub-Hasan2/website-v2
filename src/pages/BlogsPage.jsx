@@ -9,8 +9,8 @@ export default function BlogsPage() {
   usePageMeta(pages["/blogs"]);
   return (
     <section className="wrap py-8 md:py-12">
-      <SectionHeading as="h1" label="Blog" title="My articles" />
-      <SocialLinks only={["Medium", "Stack Overflow"]} className="mb-6 justify-center" />
+      <SectionHeading as="h1" title="My articles" />
+      <SocialLinks only={["Medium", "Stack Overflow"]} className="mb-6" />
       <PostList posts={posts} />
     </section>
   );

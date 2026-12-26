@@ -24,7 +24,7 @@ export default function ProjectCard({ project, priority = false }) {
         )}
       </div>
       <div className="flex flex-1 flex-col p-3 sm:p-4">
-        <p className="text-[11px] font-semibold uppercase tracking-wide text-gray-500">{category}</p>
+        <p className="text-[11px]  text-gray-500">{category}</p>
         <h3 className="mt-0.5 font-poppins text-sm sm:text-base font-semibold text-gray-900">
           {/* The link covers the whole card, so it works by touch, mouse and keyboard. */}
           <Link to={`/project/${slug}`} className="after:absolute after:inset-0 hover:text-primary">

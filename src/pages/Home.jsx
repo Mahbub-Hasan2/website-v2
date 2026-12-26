@@ -1,5 +1,6 @@
 import { HiArrowRight } from "react-icons/hi";
 import { Link } from "react-router-dom";
+import Experience from "../components/Experience.jsx";
 import Picture from "../components/Picture.jsx";
 import PostList from "../components/PostList.jsx";
 import ProjectCard from "../components/ProjectCard.jsx";
@@ -17,7 +18,7 @@ import usePageMeta from "../lib/usePageMeta.js";
 const featured = ["axivy-restaurant-os", "deen-first", "gari-qatar", "zawiyah", "deerparfum", "sahara"].map(getProject);
 
 const More = ({ to, children }) => (
-  <p className="mt-6 text-center">
+  <p className="mt-5">
     <Link to={to} className="btn-outline">
       {children} <HiArrowRight aria-hidden="true" />
     </Link>
@@ -39,7 +40,15 @@ export default function Home() {
             {profile.location} · From Bangladesh
           </p>
           <p className="mx-auto mt-3 max-w-md text-sm text-gray-600 md:mx-0">
-            Web Design & Development is my passion. My mission is to satisfy every client.
+            I'm a self-taught developer. I run my own agency,{" "}
+            <Link to="/axivy" className="text-primary underline underline-offset-2">
+              Axivy
+            </Link>
+            , and a car accessories store,{" "}
+            <Link to="/project/gari-qatar" className="text-primary underline underline-offset-2">
+              Gari Qatar
+            </Link>
+            .
           </p>
           <div className="mt-4 flex flex-wrap justify-center gap-3 md:justify-start">
             <Link to="/contact" className="btn-primary">
@@ -59,9 +68,9 @@ export default function Home() {
         />
       </section>
 
-      <section className="bg-[#F4F7FD] py-10 md:py-14">
+      <section className="border-y bg-gray-50 py-10 md:py-14">
         <div className="wrap">
-          <SectionHeading label="Projects" title="My Recent Projects" />
+          <SectionHeading title="My Recent Projects" />
           <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
             {featured.map((p) => (
               <ProjectCard key={p.slug} project={p} />
@@ -71,47 +80,45 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="wrap flex flex-col items-center gap-4 py-10 text-center sm:flex-row sm:gap-8 sm:text-left md:py-14">
-        <Picture src="/images/axivy-logo.webp" alt="Axivy" className="w-32 sm:w-40" />
-        <div className="flex-1">
-          <h2 className="font-poppins text-lg font-bold text-gray-900 sm:text-2xl">My agency</h2>
-          <p className="mt-1 text-sm text-gray-600">Websites and WhatsApp enquiry systems for small businesses in Qatar.</p>
-        </div>
-        <Link to="/axivy" className="btn-primary">
-          About Axivy
-        </Link>
-      </section>
-
-      <section className="bg-[#F4F7FD] py-10 md:py-14">
-        <div className="wrap">
-          <SectionHeading label="Services" title="What I do" />
-          <div className="grid items-center gap-8 lg:grid-cols-[3fr_2fr]">
-            <Services />
-            <Video />
-          </div>
+      <section className="wrap pt-10 md:pt-14">
+        <SectionHeading title="What I do" />
+        <div className="grid items-start gap-6 md:grid-cols-2 md:gap-8">
+          <Services />
+          <Video />
         </div>
       </section>
 
       <section className="wrap py-10 md:py-14">
-        <SectionHeading label="Skills" title="My skills" />
+        <SectionHeading title="Skills" />
         <Skills />
       </section>
 
+      <section className="wrap pb-10 md:pb-14">
+        <SectionHeading title="Experience" />
+        <Experience />
+      </section>
+
       {posts.length > 0 && (
-        <section className="bg-[#F4F7FD] py-10 md:py-14">
+        <section className="border-y bg-gray-50 py-10 md:py-14">
           <div className="wrap">
-            <SectionHeading label="Blog" title="My articles" />
+            <SectionHeading title="My articles" />
             <PostList posts={posts.slice(0, 3)} heading="h3" />
             <More to="/blogs">All articles</More>
           </div>
         </section>
       )}
 
-      <section className="bg-primary py-8 text-center text-white md:py-10">
-        <div className="wrap flex flex-wrap items-center justify-center gap-4 sm:gap-8">
-          <h2 className="font-poppins text-lg font-bold sm:text-2xl">Get in touch</h2>
-          <Link to="/contact" className="btn bg-white text-primary hover:bg-gray-100">
-            Contact me
+      <section className="wrap flex flex-wrap items-center justify-between gap-4 py-8 md:py-10">
+        <div>
+          <h2 className="font-poppins text-xl font-bold text-gray-900 sm:text-2xl">Contact</h2>
+          <p className="mt-1 text-sm text-gray-600">Call or WhatsApp: {profile.phone}</p>
+        </div>
+        <div className="flex gap-3">
+          <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary">
+            WhatsApp
+          </a>
+          <Link to="/contact" className="btn-outline">
+            Send a message
           </Link>
         </div>
       </section>

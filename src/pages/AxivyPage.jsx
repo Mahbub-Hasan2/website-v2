@@ -11,13 +11,13 @@ export default function AxivyPage() {
   usePageMeta(pages["/axivy"]);
   return (
     <>
-      <section className="wrap py-8 md:py-12 text-center">
-        <Picture priority src="/images/axivy-logo.webp" alt="" className="mx-auto w-40 sm:w-48" />
+      <section className="wrap py-8 md:py-12">
+        <Picture priority src="/images/axivy-logo.webp" alt="" className="w-36 sm:w-44" />
         <h1 className="mt-4 font-poppins text-xl font-bold text-gray-900 sm:text-2xl md:text-3xl">My agency</h1>
-        <p className="mx-auto mt-2 max-w-2xl text-sm sm:text-base text-gray-600">
+        <p className="mt-2 max-w-2xl text-sm sm:text-base text-gray-600">
           Websites and WhatsApp enquiry systems for small businesses in Qatar.
         </p>
-        <div className="mt-6 flex flex-wrap justify-center gap-3">
+        <div className="mt-4 flex flex-wrap gap-3">
           <a href="https://axivy.vercel.app" target="_blank" rel="noopener noreferrer" className="btn-primary">
             Visit Axivy <HiOutlineExternalLink aria-hidden="true" />
           </a>
@@ -29,7 +29,7 @@ export default function AxivyPage() {
 
       <section className="wrap pb-10 md:pb-14">
         <SectionHeading title="Services" />
-        <ul className="flex flex-wrap justify-center gap-2 sm:gap-3">
+        <ul className="flex flex-wrap gap-2 sm:gap-3">
           {services.map((s) => (
             <li key={s} className="rounded-lg border bg-white px-3 py-2 text-xs sm:text-sm font-medium shadow-sm">
               {s}
@@ -41,10 +41,9 @@ export default function AxivyPage() {
       <section className="bg-[#7A1735] py-8 text-white md:py-12">
         <div className="wrap grid items-center gap-6 md:grid-cols-2 md:gap-10">
           <div>
-            <p className="text-xs font-bold uppercase tracking-wide text-white/80">Our product</p>
             <h2 className="mt-1 font-poppins text-xl font-bold sm:text-2xl">Axivy Restaurant OS</h2>
             <p className="mt-2 text-sm text-white/90">
-              Operating system for restaurants and cafes in Qatar.
+              Online menu, QR table ordering and live orders for restaurants and cafes in Qatar.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a

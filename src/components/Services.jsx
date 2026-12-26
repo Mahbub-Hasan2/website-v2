@@ -1,17 +1,17 @@
 const services = [
   ["Full website creation", "Business, portfolio, company, e-commerce store or blog."],
-  ["Online store & shopping", "Payment gateway and shopping cart."],
-  ["Fixing problems", "Any type of problems & bugs."],
-  ["Maintenance & optimization", "Slow loading website? I can boost the speed."],
+  ["Online store & shopping", "Payment gateway and shopping cart. I can add it to your existing website too."],
+  ["Fixing problems", "Bugs on any website."],
+  ["Maintenance & speed", "If your website is slow, or you don't have time to maintain it."],
 ];
 
 export default function Services() {
   return (
-    <ul className="grid grid-cols-2 gap-3 sm:gap-4">
+    <ul className="divide-y border-y">
       {services.map(([name, text]) => (
-        <li key={name} className="rounded-xl border-l-4 border-primary bg-white p-3 sm:p-4 shadow-sm">
-          <h3 className="font-poppins text-sm sm:text-base font-semibold text-gray-900">{name}</h3>
-          <p className="mt-1 text-xs sm:text-sm text-gray-600">{text}</p>
+        <li key={name} className="py-3">
+          <h3 className="font-poppins text-sm font-semibold text-gray-900 sm:text-base">{name}</h3>
+          <p className="mt-0.5 text-xs text-gray-600 sm:text-sm">{text}</p>
         </li>
       ))}
     </ul>

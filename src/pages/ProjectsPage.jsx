@@ -20,10 +20,10 @@ export default function ProjectsPage() {
   const shown = groups.filter(([category]) => filter === "All" || filter === category);
 
   return (
-    <section className="bg-gray-50 py-8 md:py-12">
+    <section className="py-8 md:py-12">
       <div className="wrap">
-        <SectionHeading as="h1" label="Projects" title="My Recent Projects" />
-        <div role="group" aria-label="Filter projects" className="mb-8 flex flex-wrap justify-center gap-2">
+        <SectionHeading as="h1" title="My Recent Projects" />
+        <div role="group" aria-label="Filter projects" className="mb-8 flex flex-wrap gap-2">
           {[["All", "All"], ...groups].map(([value, label]) => (
             <button
               key={value}
@@ -48,7 +48,7 @@ export default function ProjectsPage() {
             </div>
           </section>
         ))}
-        <p className="text-center">
+        <p>
           <a href={links.github} target="_blank" rel="noopener noreferrer" className="btn-outline">
             More on my GitHub
           </a>

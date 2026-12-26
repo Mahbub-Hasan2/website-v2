@@ -5,7 +5,7 @@ import usePageMeta from "../lib/usePageMeta.js";
 export default function ContactPage() {
   usePageMeta(pages["/contact"]);
   return (
-    <section className="bg-[#F4F7FD] py-8 md:py-12">
+    <section className="bg-gray-50 py-8 md:py-12">
       <div className="wrap">
         <ContactDetails />
       </div>

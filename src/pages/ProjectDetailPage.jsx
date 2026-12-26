@@ -28,7 +28,7 @@ function ProjectView({ project }) {
       <Link to="/projects" className="inline-flex items-center gap-2 py-2 text-sm font-semibold text-primary">
         <HiArrowLeft aria-hidden="true" /> All projects
       </Link>
-      <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-gray-500">{category}</p>
+      <p className="mt-2 text-xs text-gray-500">{category}</p>
       <h1 className="font-poppins text-xl font-bold text-gray-900 sm:text-2xl md:text-3xl">{title}</h1>
       {summary && <p className="mt-1 max-w-3xl text-sm sm:text-base text-gray-600">{summary}</p>}
 
@@ -38,7 +38,7 @@ function ProjectView({ project }) {
             <Picture priority src={image} alt={`${title} preview`} className="h-auto w-full rounded-xl border shadow-sm" />
           )}
           {features && (
-            <Part title="Features">
+            <Part title="What it has">
               <ul className="list-disc space-y-1 pl-5">
                 {features.map((w) => (
                   <li key={w}>{w}</li>

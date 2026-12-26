@@ -8,15 +8,15 @@ import usePageMeta from "../lib/usePageMeta.js";
 export default function ServicePage() {
   usePageMeta(pages["/service"]);
   return (
-    <section className="bg-[#F4F7FD] py-8 md:py-12">
+    <section className="py-8 md:py-12">
       <div className="wrap">
-        <SectionHeading as="h1" label="Services" title="What I do" />
+        <SectionHeading as="h1" title="What I do" />
         <h2 className="sr-only">List of services</h2>
-        <div className="grid items-center gap-8 lg:grid-cols-[3fr_2fr]">
+        <div className="grid items-start gap-6 md:grid-cols-2 md:gap-8">
           <Services />
           <Video />
         </div>
-        <p className="mt-8 text-center">
+        <p className="mt-6">
           <Link to="/contact" className="btn-primary">
             Contact me
           </Link>

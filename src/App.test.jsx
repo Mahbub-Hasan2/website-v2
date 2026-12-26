@@ -4,6 +4,7 @@ import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import emailjs from "@emailjs/browser";
 import App from "./App.jsx";
+import images from "./data/images.json";
 import { posts } from "./data/posts.js";
 import { projects } from "./data/projects.js";
 import { pages } from "./data/seo.js";
@@ -48,13 +49,20 @@ describe("data", () => {
     expect(new Set(projects.map((p) => p.slug)).size).toBe(projects.length);
     for (const p of projects)
       for (const src of [p.image, ...(p.gallery ?? []).map((g) => g.src)].filter((s) => s?.startsWith("/")))
-        expect(existsSync(`public${src}`), src).toBe(true);
+        {
+          expect(existsSync(`public${src}`), src).toBe(true);
+          expect(images[src], `${src}: run "npm run images"`).toBeDefined();
+        }
   });
 
   it("lists posts newest first with real links", () => {
     expect(posts.length).toBeGreaterThan(0);
     expect(posts.map((p) => p.date)).toEqual(posts.map((p) => p.date).sort().reverse());
     for (const p of posts) expect(p.url).toMatch(/^https:\/\/(mahbub1\.medium\.com|dev\.to)\//);
+  });
+
+  it("gives every project its own picture, stored on this site", () => {
+    for (const p of projects) expect(p.image, p.slug).toMatch(/^\/images\//);
   });
 
   it("adds only new dashboard projects", () => {
@@ -78,6 +86,12 @@ it("shows the personal number and both places on the contact page", () => {
   open("/contact");
   expect(screen.getByRole("link", { name: "+974 6601 7230" })).toHaveAttribute("href", "tel:+97466017230");
   expect(screen.getByText(/Lives in Doha, Qatar/)).toHaveTextContent("From Habiganj, Sylhet, Bangladesh");
+});
+
+it("shows a preview while a dashboard project loads", () => {
+  vi.stubGlobal("fetch", vi.fn(() => new Promise(() => {})));
+  open("/project/0123456789abcdef01234567");
+  expect(screen.getByRole("status")).toHaveTextContent("Loading project");
 });
 
 describe("contact form", () => {

@@ -1,5 +1,4 @@
 import { useState } from "react";
-import emailjs from "@emailjs/browser";
 
 const SERVICE = "service_jfpzp9a";
 const TEMPLATE = "template_1d74zxa";
@@ -19,6 +18,8 @@ export default function ContactForm() {
     if (!form.elements.message.value.trim()) return form.elements.message.focus();
     setStatus("sending");
     try {
+      // Only fetched when someone sends a message, to keep the first load small.
+      const { default: emailjs } = await import("@emailjs/browser");
       await emailjs.sendForm(SERVICE, TEMPLATE, form, { publicKey: PUBLIC_KEY });
       form.reset();
       setStatus("sent");

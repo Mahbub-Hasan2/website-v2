@@ -1,24 +1,26 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
+import Picture from "./Picture.jsx";
 
-export default function ProjectCard({ project }) {
+export default function ProjectCard({ project, priority = false }) {
   const { slug, title, summary, image, category, skills, note } = project;
-  const [broken, setBroken] = useState(false);
+  const nameOnly = (
+    <div className="grid h-full place-items-center bg-gradient-to-br from-blue-600 to-blue-900 p-6 text-center font-poppins text-2xl font-bold text-white">
+      {title}
+    </div>
+  );
   return (
     <article className="group relative flex flex-col overflow-hidden rounded-xl border bg-white shadow-sm transition-shadow focus-within:shadow-lg hover:shadow-lg">
-      <div className="aspect-[16/10] overflow-hidden bg-gray-100">
-        {image && !broken ? (
-          <img
+      <div className="aspect-[16/10] overflow-hidden border-b bg-gray-100">
+        {image ? (
+          <Picture
             src={image}
             alt=""
-            loading="lazy"
-            onError={() => setBroken(true)}
+            priority={priority}
+            fallback={nameOnly}
             className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
           />
         ) : (
-          <div className="grid h-full place-items-center bg-gradient-to-br from-blue-600 to-blue-900 p-6 text-center font-poppins text-2xl font-bold text-white">
-            {title}
-          </div>
+          nameOnly
         )}
       </div>
       <div className="flex flex-1 flex-col p-5">

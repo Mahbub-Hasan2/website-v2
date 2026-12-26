@@ -6,6 +6,7 @@ Personal website of Munir Uddin Mahbub. Built with React, Vite and Tailwind CSS.
 npm install
 npm run dev      # local development
 npm test         # tests
+npm run images   # run after adding a picture to public/images
 npm run build    # production build, written to build/
 ```
 
@@ -20,4 +21,4 @@ npm run build    # production build, written to build/
 | `src/components/Skills.jsx`, `Services.jsx` | Skills and services |
 
 Projects added in the old dashboard (`mahbub-backend`) still appear on the Projects page.
-`scripts/static-pages.js` runs after the build and writes one HTML file per page, the sitemap and the 404 page.
+`scripts/static-pages.js` runs after the build and writes every page as ready HTML, the sitemap and the 404 page.

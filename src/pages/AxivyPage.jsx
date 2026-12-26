@@ -1,5 +1,6 @@
 import { HiOutlineExternalLink } from "react-icons/hi";
 import { Link } from "react-router-dom";
+import Picture from "../components/Picture.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
 import { pages } from "../data/seo.js";
 import usePageMeta from "../lib/usePageMeta.js";
@@ -26,7 +27,7 @@ export default function AxivyPage() {
   return (
     <>
       <section className="wrap py-12 text-center">
-        <img src="/images/axivy-logo.webp" alt="" width="400" height="200" className="mx-auto w-56" />
+        <Picture priority src="/images/axivy-logo.webp" alt="" className="mx-auto w-56" />
         <h1 className="mt-4 font-poppins text-3xl font-bold text-gray-900 md:text-4xl">Axivy, my agency</h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
           Axivy builds simple websites and WhatsApp enquiry systems for small businesses in Qatar. The goal is that every
@@ -97,12 +98,9 @@ export default function AxivyPage() {
               </Link>
             </div>
           </div>
-          <img
+          <Picture
             src="/images/restaurant-os.webp"
             alt="Axivy Restaurant OS: your own online ordering, no commission"
-            width="1100"
-            height="688"
-            loading="lazy"
             className="rounded-xl shadow-lg"
           />
         </div>

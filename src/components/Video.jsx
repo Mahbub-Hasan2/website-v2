@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { BsPlayFill } from "react-icons/bs";
+import Picture from "./Picture.jsx";
 
 export default function Video() {
   const [playing, setPlaying] = useState(false);
@@ -15,7 +16,7 @@ export default function Video() {
         />
       ) : (
         <button type="button" onClick={() => setPlaying(true)} aria-label="Play the introduction video" className="h-full w-full">
-          <img src="/images/video-poster.webp" alt="" loading="lazy" className="h-full w-full object-cover" />
+          <Picture src="/images/video-poster.webp" alt="" className="h-full w-full object-cover" />
           <span className="absolute inset-0 grid place-items-center">
             <span className="grid h-20 w-20 place-items-center rounded-full bg-primary text-5xl text-white">
               <BsPlayFill aria-hidden="true" />

@@ -1,14 +1,27 @@
-// After `vite build`: writes one HTML file per page with its own title, description
-// and share tags, so search engines and link previews work without JavaScript.
-// Also writes sitemap.xml and 404.html.
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+// Last step of the build. Writes every page as ready HTML, so people see the content
+// before any JavaScript has loaded, and search engines and link previews work.
+// Also writes shell.html (projects from the dashboard), 404.html and sitemap.xml.
+import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { render } from "../.ssr/entry-server.js";
 import { pages } from "../src/data/seo.js";
 import { SITE_URL, links, profile } from "../src/data/site.js";
 
 const OUT = "build";
-const template = readFileSync(`${OUT}/index.html`, "utf8");
 const BLOCK = /<!-- seo:start[\s\S]*?seo:end -->/;
-if (!BLOCK.test(template)) throw new Error("SEO block not found in index.html");
+
+// Put the CSS inside the page and ask for the two main fonts early: nothing blocks the first paint.
+const source = readFileSync(`${OUT}/index.html`, "utf8");
+const cssLink = source.match(/<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)">/);
+if (!BLOCK.test(source) || !source.includes("<!--app-->") || !cssLink) throw new Error("index.html has changed shape");
+const css = readFileSync(OUT + cssLink[1], "utf8");
+const fonts = readdirSync(`${OUT}/assets`)
+  .filter((f) => /^(inter-latin-wght-normal|poppins-latin-700-normal)-.*\.woff2$/.test(f))
+  .map((f) => `<link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin />`);
+if (fonts.length !== 2) throw new Error("Expected two main fonts");
+const template = source.replace(cssLink[0], () => `${fonts.join("\n    ")}\n    <style>${css}</style>`);
+
+const page = (head, html) => template.replace(BLOCK, () => head).replace("<!--app-->", () => html);
+const noindex = (title) => `<title>${title}</title>\n    <meta name="robots" content="noindex" />`;
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
@@ -45,16 +58,12 @@ function head(path, { title, description }) {
 for (const [path, meta] of Object.entries(pages)) {
   const dir = OUT + path;
   mkdirSync(dir, { recursive: true });
-  writeFileSync(`${dir}/index.html`, template.replace(BLOCK, () => head(path, meta)));
+  writeFileSync(`${dir}/index.html`, page(head(path, meta), render(path)));
 }
 
-writeFileSync(
-  `${OUT}/404.html`,
-  template.replace(
-    BLOCK,
-    () => `<title>Page not found | ${esc(profile.name)}</title>\n    <meta name="robots" content="noindex" />`
-  )
-);
+writeFileSync(`${OUT}/404.html`, page(noindex(`Page not found | ${esc(profile.name)}`), render("/404")));
+writeFileSync(`${OUT}/shell.html`, page(noindex(esc(profile.name)), ""));
+rmSync(".ssr", { recursive: true });
 
 const urls = Object.keys(pages).map((p) => `  <url><loc>${SITE_URL}${p}</loc></url>`);
 writeFileSync(

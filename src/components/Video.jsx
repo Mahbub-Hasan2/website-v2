@@ -18,7 +18,7 @@ export default function Video() {
         <button type="button" onClick={() => setPlaying(true)} aria-label="Play the introduction video" className="h-full w-full">
           <Picture src="/images/video-poster.webp" alt="" className="h-full w-full object-cover" />
           <span className="absolute inset-0 grid place-items-center">
-            <span className="grid h-20 w-20 place-items-center rounded-full bg-primary text-5xl text-white">
+            <span className="grid h-14 w-14 sm:h-16 sm:w-16 place-items-center rounded-full bg-primary text-4xl text-white">
               <BsPlayFill aria-hidden="true" />
             </span>
           </span>

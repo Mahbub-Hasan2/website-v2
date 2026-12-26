@@ -11,49 +11,39 @@ import usePageMeta from "../lib/usePageMeta.js";
 import NotFound from "./NotFound.jsx";
 
 const Part = ({ title, children }) => (
-  <section className="mt-8">
-    <h2 className="font-poppins text-xl font-semibold text-gray-900">{title}</h2>
-    <div className="mt-2 space-y-2 text-gray-600">{children}</div>
+  <section className="mt-6">
+    <h2 className="font-poppins text-base sm:text-lg font-semibold text-gray-900">{title}</h2>
+    <div className="mt-2 space-y-2 text-sm text-gray-600">{children}</div>
   </section>
 );
 
 function ProjectView({ project }) {
-  const { slug, title, category, summary, image, gallery = [], live, github, note, skills, problem, work, result, paragraphs } =
+  const { slug, title, category, summary, image, gallery = [], live, github, note, skills, features, paragraphs } =
     project;
   usePageMeta({ title: `${title} | ${profile.name}`, description: summary });
   const next = projects[(projects.findIndex((p) => p.slug === slug) + 1) % projects.length];
 
   return (
-    <article className="wrap py-10">
+    <article className="wrap py-6 md:py-10">
       <Link to="/projects" className="inline-flex items-center gap-2 py-2 text-sm font-semibold text-primary">
         <HiArrowLeft aria-hidden="true" /> All projects
       </Link>
-      <p className="mt-4 text-sm font-semibold uppercase tracking-wide text-gray-500">{category}</p>
-      <h1 className="font-poppins text-3xl font-bold text-gray-900 md:text-4xl">{title}</h1>
-      {summary && <p className="mt-3 max-w-3xl text-lg text-gray-600">{summary}</p>}
+      <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-gray-500">{category}</p>
+      <h1 className="font-poppins text-xl font-bold text-gray-900 sm:text-2xl md:text-3xl">{title}</h1>
+      {summary && <p className="mt-1 max-w-3xl text-sm sm:text-base text-gray-600">{summary}</p>}
 
-      <div className="mt-8 grid items-start gap-8 lg:grid-cols-[1fr_18rem]">
+      <div className="mt-5 grid items-start gap-6 lg:grid-cols-[1fr_18rem]">
         <div className="min-w-0">
           {image && (
             <Picture priority src={image} alt={`${title} preview`} className="h-auto w-full rounded-xl border shadow-sm" />
           )}
-          {problem && (
-            <Part title="The problem">
-              <p>{problem}</p>
-            </Part>
-          )}
-          {work && (
-            <Part title="What I built">
-              <ul className="list-disc space-y-2 pl-5">
-                {work.map((w) => (
+          {features && (
+            <Part title="Features">
+              <ul className="list-disc space-y-1 pl-5">
+                {features.map((w) => (
                   <li key={w}>{w}</li>
                 ))}
               </ul>
-            </Part>
-          )}
-          {result && (
-            <Part title="Where it stands">
-              <p>{result}</p>
             </Part>
           )}
           {paragraphs?.length > 0 && (
@@ -65,10 +55,10 @@ function ProjectView({ project }) {
           )}
         </div>
 
-        <aside aria-label="Project facts" className="space-y-5 rounded-xl border bg-gray-50 p-5 lg:sticky lg:top-24">
+        <aside aria-label="Project facts" className="space-y-4 rounded-xl border bg-gray-50 p-4 lg:sticky lg:top-24">
           {note && <p className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900">{note}</p>}
           {(live || github) && (
-            <div className="grid gap-3">
+            <div className="grid grid-cols-2 gap-3 lg:grid-cols-1">
               {live && (
                 <a href={live} target="_blank" rel="noopener noreferrer" className="btn-primary">
                   Visit website <HiOutlineExternalLink aria-hidden="true" />
@@ -83,7 +73,7 @@ function ProjectView({ project }) {
           )}
           {skills.length > 0 && (
             <div>
-              <h2 className="font-poppins font-semibold text-gray-900">Built with</h2>
+              <h2 className="font-poppins text-sm font-semibold text-gray-900">Built with</h2>
               <ul className="mt-3 flex flex-wrap gap-2">
                 {skills.map((s) => (
                   <li key={s} className="tag">
@@ -98,20 +88,20 @@ function ProjectView({ project }) {
 
       {gallery.length > 0 && (
         <Part title="Screenshots">
-          <div className="grid items-start gap-5 pt-2 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-2 items-start gap-3 pt-2 sm:gap-5 lg:grid-cols-3">
             {gallery.map(({ src, alt }) => (
               <figure key={src}>
                 <a href={src} target="_blank" rel="noopener noreferrer">
-                  <Picture src={src} alt={alt} className="h-auto w-full rounded-lg border shadow-sm" />
+                  <Picture src={src} alt={alt} className="h-auto max-h-64 w-full rounded-lg border object-cover object-top shadow-sm sm:max-h-96" />
                 </a>
-                <figcaption className="mt-2 text-sm text-gray-500">{alt}</figcaption>
+                <figcaption className="mt-1 text-xs text-gray-500">{alt}</figcaption>
               </figure>
             ))}
           </div>
         </Part>
       )}
 
-      <p className="mt-12 border-t pt-6 text-right">
+      <p className="mt-8 border-t pt-6 text-right">
         <Link to={`/project/${next.slug}`} className="btn-outline">
           Next: {next.title} <HiArrowRight aria-hidden="true" />
         </Link>

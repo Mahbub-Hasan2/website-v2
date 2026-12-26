@@ -8,7 +8,7 @@ export const profile = {
   // Personal number. The Axivy business number is only on the Axivy website.
   phone: "+974 6601 7230",
   whatsapp: "https://wa.me/97466017230",
-  resume: "https://drive.google.com/file/d/1zsPsX3IMfcf1EacJMU6U5_M-H6pSLrO3/view?usp=sharing",
+  resume: "/resume.pdf",
 };
 
 export const links = {

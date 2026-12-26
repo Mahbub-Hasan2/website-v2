@@ -12,6 +12,7 @@
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node scripts/static-pages.js",
     "preview": "vite preview",
     "images": "node scripts/image-data.js",
+    "resume": "node scripts/resume.js",
     "test": "vitest run"
   },
   "dependencies": {

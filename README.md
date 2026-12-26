@@ -17,6 +17,7 @@ npm run build    # production build, written to build/
 | `src/data/projects.js` | Projects and their case studies |
 | `src/data/posts.js` | Blog articles |
 | `src/data/site.js` | Phone, location, resume and social links |
+| `docs/resume.html` | The resume. Run `npm run resume` after a change to make `public/resume.pdf` |
 | `src/data/seo.js` | Title and description of every page |
 | `src/components/Skills.jsx`, `Services.jsx` | Skills and services |
 

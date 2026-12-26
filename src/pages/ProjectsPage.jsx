@@ -8,9 +8,9 @@ import { useDashboardProjects } from "../lib/projectsApi.js";
 import usePageMeta from "../lib/usePageMeta.js";
 
 const groups = [
-  ["Product", "My products", "Things I started and run myself."],
-  ["Client work", "Client work", "Built for clients, from the first plan to delivery."],
-  ["GitHub", "Code on GitHub", "Projects whose code you can read."],
+  ["Product", "My products"],
+  ["Client work", "Client work"],
+  ["GitHub", "GitHub projects"],
 ];
 
 export default function ProjectsPage() {
@@ -20,12 +20,10 @@ export default function ProjectsPage() {
   const shown = groups.filter(([category]) => filter === "All" || filter === category);
 
   return (
-    <section className="bg-gray-50 py-12">
+    <section className="bg-gray-50 py-8 md:py-12">
       <div className="wrap">
-        <SectionHeading as="h1" label="Projects" title="My projects">
-          Products I run, work for clients, and code you can read on GitHub.
-        </SectionHeading>
-        <div role="group" aria-label="Filter projects" className="mb-10 flex flex-wrap justify-center gap-2">
+        <SectionHeading as="h1" label="Projects" title="My Recent Projects" />
+        <div role="group" aria-label="Filter projects" className="mb-8 flex flex-wrap justify-center gap-2">
           {[["All", "All"], ...groups].map(([value, label]) => (
             <button
               key={value}
@@ -38,11 +36,10 @@ export default function ProjectsPage() {
             </button>
           ))}
         </div>
-        {shown.map(([category, title, text], group) => (
-          <section key={category} className="mb-14">
-            <h2 className="font-poppins text-2xl font-bold text-gray-900">{title}</h2>
-            <p className="mb-6 mt-1 text-gray-600">{text}</p>
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {shown.map(([category, title], group) => (
+          <section key={category} className="mb-10">
+            <h2 className="mb-4 font-poppins text-lg font-bold sm:text-xl text-gray-900">{title}</h2>
+            <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
               {all
                 .filter((p) => p.category === category)
                 .map((p, i) => (

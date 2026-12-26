@@ -4,7 +4,7 @@ import Picture from "./Picture.jsx";
 export default function ProjectCard({ project, priority = false }) {
   const { slug, title, summary, image, category, skills, note } = project;
   const nameOnly = (
-    <div className="grid h-full place-items-center bg-gradient-to-br from-blue-600 to-blue-900 p-6 text-center font-poppins text-2xl font-bold text-white">
+    <div className="grid h-full place-items-center bg-gradient-to-br from-blue-600 to-blue-900 p-3 text-center font-poppins text-base sm:text-xl font-bold text-white">
       {title}
     </div>
   );
@@ -23,17 +23,17 @@ export default function ProjectCard({ project, priority = false }) {
           nameOnly
         )}
       </div>
-      <div className="flex flex-1 flex-col p-5">
-        <p className="text-xs font-semibold uppercase tracking-wide text-gray-500">{category}</p>
-        <h3 className="mt-1 font-poppins text-lg font-semibold text-gray-900">
+      <div className="flex flex-1 flex-col p-3 sm:p-4">
+        <p className="text-[11px] font-semibold uppercase tracking-wide text-gray-500">{category}</p>
+        <h3 className="mt-0.5 font-poppins text-sm sm:text-base font-semibold text-gray-900">
           {/* The link covers the whole card, so it works by touch, mouse and keyboard. */}
           <Link to={`/project/${slug}`} className="after:absolute after:inset-0 hover:text-primary">
             {title}
           </Link>
         </h3>
-        {summary && <p className="mt-2 text-sm text-gray-600">{summary}</p>}
-        {note && <p className="mt-2 text-xs text-gray-500">{note}</p>}
-        <ul className="mt-auto flex flex-wrap gap-2 pt-4">
+        {summary && <p className="mt-1 text-xs text-gray-600 sm:text-sm">{summary}</p>}
+        {note && <p className="mt-1 text-xs text-gray-500">{note}</p>}
+        <ul className="mt-auto hidden flex-wrap gap-1.5 pt-3 sm:flex">
           {skills.slice(0, 4).map((s) => (
             <li key={s} className="tag">
               {s}

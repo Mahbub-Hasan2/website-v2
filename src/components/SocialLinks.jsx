@@ -1,13 +1,12 @@
 import { BsGithub, BsInstagram, BsStackOverflow, BsTwitter, BsWhatsapp, BsYoutube } from "react-icons/bs";
-import { FaDev, FaFacebookF, FaLinkedinIn, FaTelegramPlane } from "react-icons/fa";
-import { SiMedium } from "react-icons/si";
+import { FaDev, FaFacebookF, FaLinkedinIn, FaMedium, FaTelegramPlane } from "react-icons/fa";
 import { links, profile } from "../data/site.js";
 
 const items = [
   ["LinkedIn", links.linkedin, FaLinkedinIn, "bg-[#0864C0] text-white"],
   ["GitHub", links.github, BsGithub, "bg-white text-gray-900"],
   ["WhatsApp", profile.whatsapp, BsWhatsapp, "bg-[#25933A] text-white"],
-  ["Medium", links.medium, SiMedium, "bg-white text-gray-900"],
+  ["Medium", links.medium, FaMedium, "bg-white text-gray-900"],
   ["DEV Community", links.devto, FaDev, "bg-white text-gray-900"],
   ["YouTube", links.youtube, BsYoutube, "bg-white text-[#FF0000]"],
   ["Stack Overflow", links.stackoverflow, BsStackOverflow, "bg-white text-[#C75B00]"],

@@ -6,28 +6,28 @@ export const pages = {
   "/": {
     title: "Munir Uddin Mahbub | Full-Stack Web Developer in Doha, Qatar",
     description:
-      "Full-stack developer working with React, Next.js, Node.js and MongoDB. Founder of Axivy and maker of Axivy Restaurant OS and Deen First.",
+      "Full-stack web developer specialized in MERN stack. React, Next.js, Node.js, Express and MongoDB.",
   },
   "/projects": {
     title: "Projects | Munir Uddin Mahbub",
-    description: "Products, client work and open-source projects built by Munir Uddin Mahbub.",
+    description: "Recent projects by Munir Uddin Mahbub.",
   },
   "/axivy": {
     title: "Axivy, my agency | Munir Uddin Mahbub",
     description:
-      "Axivy builds websites and WhatsApp enquiry systems for small businesses in Qatar, and makes Axivy Restaurant OS.",
+      "Websites and WhatsApp enquiry systems for small businesses in Qatar.",
   },
   "/service": {
     title: "Services | Munir Uddin Mahbub",
-    description: "Full websites, online stores, bug fixing, speed and maintenance for your website.",
+    description: "Full website creation, online store, fixing problems and maintenance.",
   },
   "/blogs": {
     title: "Blog | Munir Uddin Mahbub",
-    description: "Articles on JavaScript, React and web development by Munir Uddin Mahbub.",
+    description: "JavaScript and React articles by Munir Uddin Mahbub.",
   },
   "/contact": {
     title: "Contact | Munir Uddin Mahbub",
-    description: "Get in touch about a website, a web app or a project idea.",
+    description: "Phone, WhatsApp, email and contact form.",
   },
   ...Object.fromEntries(
     projects.map((p) => [`/project/${p.slug}`, { title: `${p.title} | Munir Uddin Mahbub`, description: p.summary }])

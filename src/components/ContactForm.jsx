@@ -5,7 +5,7 @@ const TEMPLATE = "template_1d74zxa";
 const PUBLIC_KEY = "tj4zchgaAjf2dL760"; // EmailJS public key, meant to be used in the browser
 
 const field =
-  "mt-2 block w-full rounded-lg border border-gray-300 bg-gray-50 p-3 text-base text-gray-900 focus:border-primary";
+  "mt-2 block w-full rounded-lg border border-gray-300 bg-gray-50 p-2.5 text-base text-gray-900 focus:border-primary";
 
 export default function ContactForm() {
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error
@@ -29,7 +29,7 @@ export default function ContactForm() {
   };
 
   return (
-    <form onSubmit={onSubmit} className="space-y-5">
+    <form onSubmit={onSubmit} className="space-y-4">
       <label className="block text-sm font-medium text-gray-900">
         Your name
         <input type="text" name="name" autoComplete="name" required className={field} />
@@ -40,7 +40,7 @@ export default function ContactForm() {
       </label>
       <label className="block text-sm font-medium text-gray-900">
         Your message
-        <textarea name="message" rows="5" required minLength={10} className={field} />
+        <textarea name="message" rows="4" required minLength={10} className={field} />
       </label>
       <div className="hidden" aria-hidden="true">
         <label>
